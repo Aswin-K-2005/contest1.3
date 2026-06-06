@@ -1,0 +1,183 @@
+<!Doctype HTML>
+<html>
+<head>
+    <title>dev</title>
+    <style>
+        .body{
+        }        
+        .Nav{
+            display:flex;
+            background-color:gray;
+            border:10px
+            padding:20px;
+            flex-direction:row;
+        }
+        .nav2{
+        display:flex;
+        padding-left:400px;
+        gap:20px;
+        justify-content:space-between;
+        }
+        .flex-container{
+            display:flex;
+            flex-direction:row;
+            justify-content:space-between;
+
+        }
+        .items{
+            display:flex;
+            
+
+            height:400px;
+            width:150px;
+            border:2px;
+            border-color:green;
+            
+        }
+        .cart{
+            display:flex;
+            height:400px;
+            width:200px;
+            border:2px;
+            
+        }
+        .image-container{
+        border: 4px solid #1C6EA4;
+        padding:20px 20px;
+        height:200px;
+
+        }
+        
+        .pictures{
+            display:flex;
+            border:2px;
+            height:500px;
+            width:700px;
+            background-color:gray;
+            padding:20px 20px;
+            justify-content:space-between;
+            gap:20px;
+            flex-wrap:wrap
+            }
+        .name{
+            display:flex;
+            justify-content:space-between;
+            border: 4px solid #1C6EA4;
+
+        }
+        .cart{
+        height:200px;
+        width:200px;
+        }
+        
+.myButton {
+color: rgb(255, 255, 255); font-size: 19px; line-height: 19px; padding: 17px; border-radius: 14px; font-family: Georgia, serif; font-weight: normal;width:150px}
+.myButton:hover {
+background: #1C6EA4; }
+        .myButton:active {
+    background: #144E75; }
+
+    </style>
+    <div class="Nav">
+        <div class="padding_left:5px">
+        <img src="" alt="image">
+        <input type ="text" placeholder="search bar">
+        </div>
+        <div class="nav2">
+         <a href="#">About us</a></li>
+         <a href="#">contact</a></li>
+         <a href="#">signup</a></li>
+         <a href="#">login</a></li>
+        </div>
+
+        </div>
+
+    <body>
+        </br>
+        <div class="flex-container">
+            <div id="change" class="items">
+                Total items:5
+            </div>
+
+            <div class="pictures" id="parent">
+                <div class="image-container">
+                    <img src="" alt=image style="padding:20px 20px">
+
+                    <div class="name" id="id1">
+                        <p >name</p>
+                        <p style="padding-left:20px">price</p>
+                    </div>
+                    <button class="myButton" onlclick="change('id1')">+</button>
+                     
+                </div>
+                <div class="image-container" id="id2">
+                    <img src="" alt=image style="padding:20px 20px">
+
+                    <div class="name">
+                        <p >name</p>
+                        <p style="padding-left:20px">price</p>
+                    </div>
+                    <button class="myButton" onclick="change('id2')">+</button>
+                     
+                    
+                 </div>
+                 <div class="image-container" id="id3">
+                    <img src="" alt=image style="padding:20px 20px">
+
+                    <div class="name">
+                        <p >name</p>
+                        <p style="padding-left:20px">price</p>
+                    </div>
+                    <button class="myButton" onclick="change('id3')"`>+</button>
+                     
+                    
+                 </div>
+                    
+                 <div class="image-container" id="idk">
+                    <img src="" alt=image style="padding:20px 20px">
+
+                    <div class="name" id="data">
+                        <p >name</p>
+                        <p style="padding-left:20px">price</p>
+                    </div>
+                    <button class="myButton" onclick="change('idk','data')">+</button>
+                     
+                    
+                 </div>
+
+
+                </div>
+             
+                    
+            <div class="cart" id="cart1">
+               <div id="counter">Addedn Items:0</div>
+               <div id="items">Items</div>
+            </div>
+        </div>
+        <script>
+            let count=0;
+            function increment(){
+                count++;
+                let c=document.getElementById('counter');
+                c.innerText=`Added Items:${count}`;
+
+                console.log(count);
+            }
+            
+            function change(btn,data){
+
+                let parent=document.getElementById('parent')
+                let child=document.getElementById(btn)
+                parent.removeChild(child);
+                increment();
+            }
+        </script>
+
+    </body>
+
+            
+
+
+
+    
+
